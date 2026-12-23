@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head>
+<base href="./public/">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#101521"><title>Racing GP</title>
+<meta name="description" content="Play Racing GP in your browser. Race on six circuits with five vehicles, AI opponents and personal best-lap ghosts.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='orangered' d='M10 5h9L9 27H0zM22 5h9L21 27h-9z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<canvas id="circuit" aria-hidden="true"></canvas>
+<canvas id="world" aria-label="Race view"></canvas>
+<div id="scene"><div id="sun"></div><div id="hills"></div><div id="ground"></div><div id="wash"></div></div>
+<main id="menu"></main>
+<div id="hud" hidden>
+  <div id="timing"></div><div id="rank"></div><div id="speed"></div><div id="lights"></div>
+  <div id="notice"></div><button data-act="pause" id="pause" aria-label="Pause">Ⅱ</button>
+  <div id="touch"><button data-key="a">◀</button><button data-key="d">▶</button><i></i><button id="boost" data-key="shift" hidden>ERS</button><button data-key="s">BRK</button><button class="hot" data-key="w">GO</button></div>
+  <div id="replay" hidden><button data-act="result">Exit replay</button></div>
+</div>
+<script src="engine.js"></script><script src="art.js"></script><script src="vehicles.js"></script><script src="scenery.js"></script><script src="renderer.js"></script><script src="view.js"></script><script src="app.js"></script>
+</body></html>
+
